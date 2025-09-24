@@ -8,14 +8,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/index.css"></head>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+
 <body>
   <a href="#main" class="skip">본문 바로가기</a>
   <header>
     <div class="container nav">
       <div class="brand">
-        <div class="brand__logo" aria-hidden="true"></div>
-        <span class="brand__name">민영</span>
+        <span class="brand__name">@kang min young</span>
       </div>
       <input type="checkbox" id="nav-toggle" aria-label="메뉴 열기/닫기">
       <label class="hamburger" for="nav-toggle" aria-hidden="true">
@@ -34,6 +38,26 @@
   </header>
 
   <main id="main">
+    <section class="intro">
+      <div class="container">
+        <div>
+          <h1>IMYMEMINE</h1>
+      </div>
+    </section>
+    <section class="index">
+      <div class="container">
+        <div class="index_box">
+          <div class="index_right"><h2>Index</h2></div>
+          <div class="index_left">
+            <ul>
+              <li>I. <span> About Me</span></li>
+              <li>MY. <span> My Skills</span></li>
+              <li>ME. <span> Projects</span></li>
+              <li>MINE. <span> Vision & Future</span></li>
+            </ul>
+          </div>
+      </div>
+    </section>
     <!-- Hero -->
     <section class="hero">
       <div class="container hero__inner">
@@ -50,15 +74,8 @@
             <!--div class="stat"><b>38</b><span>완료 프로젝트</span></!--div>
             <div-- class="stat"><b>12</b><span>브랜드 런칭</span></div-->
           </div>
-        </div>
-        <!--aside class="hero__card" aria-label="소개 카드">
-          <h3 style="margin:0 0 8px">최근 하이라이트</h3>
-          <ul style="margin:0;padding-left:18px;color:var(--muted)">
-            <li>이커머스 전환율 21% 개선 (A/B 테스트)</li>
-            <li>디자인 시스템 구축 · 문서화</li>
-            <li>웹 접근성(WCAG 2.2) 주요 항목 반영</li>
-          </ul>
-        </!--asid-->
+        </div>  
+
       </div>
     </section>
 
@@ -79,7 +96,6 @@
               <span class="tag">Design System</span>
               <span class="tag">E-commerce</span>
               <span class="tag">Cafe24 · Shopify</span>
-              <span class="tag">A11y</span>
             </div>
           </div>
           <div class="about__card">
@@ -116,7 +132,7 @@
     </section>
 
     <!-- Projects -->
-    <section id="projects">
+    <!--section id="projects">
       <div class="container">
         <div class="section__head">
           <h2 class="section__title">Projects</h2>
@@ -163,7 +179,7 @@
           </article>
         </div>
       </div>
-    </section>
+    </!--section-->
 
     <!-- Experience -->
     <section id="experience">
@@ -181,14 +197,14 @@
               <li>디자인 시스템(토큰/컴포넌트) 정립</li>
             </ul>
           </div>
-          <div class="timeitem">
+          <!--div class="timeitem">
             <b>프리랜서 · 웹/브랜딩</b>
             <div style="color:var(--muted);font-size:14px">2020.06 - 2022.02</div>
             <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted)">
               <li>브랜드 아이덴티티 및 사이트 제작</li>
               <li>운영 매뉴얼 문서화, 협업 프로세스 개선</li>
             </ul>
-          </div>
+          </!--div-->
         </div>
       </div>
     </section>
@@ -218,6 +234,7 @@
             </div>
           </div>
         </div>
+        <h2>thank you</h2>
       </div>
     </section>
   </main>
@@ -225,10 +242,9 @@
   <footer>
     <div class="container">© <span id="year"></span> Your Name. All rights reserved.</div>
   </footer>
+  <script src="js/index.js"></script>
 
-  <script>
-    // 연도 자동 표기 (JS 사용 불가 요청이 없다면 약간의 편의 스크립트 허용)
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  
 </body>
+
 </html>
